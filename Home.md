@@ -1,1 +1,1 @@
-The original project was to create a piece of software that would allow us to create a resume book. But now, I think it'd be better to have a tool that could build a resume book, _and_ help us organize our organization (simple things like holding a member list, funding information etc.)
+The original project was to create a piece of software that would allow us to create a resume book. But now, I think it'd be better to have a tool that could build a resume book, _and_ help us organize our organization (simple things like holding a member list etc.)
